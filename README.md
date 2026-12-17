@@ -19,7 +19,13 @@ Software architect in the Berlin area, with 14+ years building backend systems. 
 - Keeping services from breaking each other: contract testing with Pact, load testing, capacity planning.
 - Product engineering: checkout funnels, and asynchronous order flows over RabbitMQ.
 
-**Tools I reach for:** C#/.NET, Java/Spring Boot, Go, TypeScript, Python · Kafka, MQTT, RabbitMQ, Postgres, Redis, ClickHouse · Kubernetes (CKA), Azure, AWS, Bedrock.
+**Tools I reach for**
+
+- Languages: C#/.NET, Java/Spring Boot, Go, TypeScript, Python
+- Messaging and streaming: Kafka, MQTT, RabbitMQ
+- Databases: Postgres, SQL Server, Redis, Cosmos DB
+- Time series and analytics: InfluxDB, ClickHouse, Azure Data Explorer, Parquet in object storage
+- Platform: Kubernetes (CKA), Azure, AWS, Bedrock
 
 **Things I build in my own time**
 
